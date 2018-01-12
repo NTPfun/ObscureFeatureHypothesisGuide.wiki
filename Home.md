@@ -1,5 +1,7 @@
 Welcome to the ObscureFeatureHypothesisGuide wiki!
 
+The aim of this project is to create a simple, easy to follow guide, based on the Obscure Feature Hypothesis. 
+
 "What is the Obscure Feature Hypothesis?" you may be wondering. Wonder no more.   
   
 [Summary](http://jesusgilhernandez.com/2013/01/07/obscure-features-hypothesis/)
